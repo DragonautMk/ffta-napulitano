@@ -1,0 +1,16 @@
+{
+  "schema": "ffta-text-1",
+  "locale": "nap",
+  "table": "strings/names",
+  "entries": {
+    "0485": "Cafè",
+    "0486": "Cafè doppio",
+    "0487": "Cafè sospeso",
+    "0488": "Limoncello",
+    "0489": "Babà",
+    "0490": "Curniciello",
+    "0491": "Acqua 'e mare",
+    "0493": "Sfugliatella",
+    "0495": "San Gennaro"
+  }
+}

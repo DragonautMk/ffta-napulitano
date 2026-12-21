@@ -1,0 +1,27 @@
+{
+  "schema": "ffta-text-1",
+  "locale": "nap",
+  "table": "strings/menu_labels",
+  "entries": {
+    "0001": "Ordene",
+    "0002": "Fatica",
+    "0004": "Opziune",
+    "0005": "Fuje",
+    "0006": "Sarva",
+    "0008": "Muòvete",
+    "0009": "Fà",
+    "0010": "Aspè",
+    "0011": "Statu",
+    "0012": "Mena",
+    "0021": "Sarva",
+    "0022": "Carreca",
+    "0023": "Iesce",
+    "0033": "Accatta",
+    "0034": "Vinne",
+    "0037": "Arreto",
+    "0056": "Lassa stà",
+    "0093": "Puteca",
+    "0094": "Cantina",
+    "0095": "Galera"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "ffta-text-1",
+  "locale": "nap",
+  "table": "dialogue/bank_00",
+  "entries": {
+    "0000": "Mannaggia!\nPecché me tocca sempe\nchilli cchiù scarse?{70}{63}Perdimmo comme\nsempe. Che\nspasso...{61}{63}",
+    "0001": "Uè, Mewt.\nAddò sta 'o\norsacchiotto oje?{61}{63}",
+    "0003": "Nun vuleva ca 'o\nprezioso orsacchiotto\nse nfunnesse 'e neve!{61}{63}",
+    "0004": "Uuuuh...\nT'o dette mammà\nchill'orsacchiotto?{61}{63}",
+    "0005": "Che vuò,\nguagliunciello?{61}{63}",
+    "0006": "Lassalo stà.\nTanto nun dice\nniente.{70}{63}{g006} comme a\nna piccerella!{61}{63}",
+    "0007": "Uè! Chesto è\nmaschilismo!{70}{63}Cunosco {g0f6}piccerelle{g0f6}\nca ve pigliassero\na cauce areto!{61}{63}",
+    "0008": "Uè, Ritz!\nChe tiene?{61}{63}",
+    "0009": "Nun vuò stà\n'int'a chella squadra,\novero?{70}{63}Vuò cagnà?\nJesse meglio?\nJammo, muovete!{61}{63}",
+    "0010": "Avisse parlà.\nDicere almeno\n'o nomme tujo.{70}{63}Nun può essere\n'o {g0f6}guagliunciello{g0f6}\npe' sempe!{61}{63}",
+    "0012": "Nun t'aje\nda scusà, Mewt.{70}{63}Nun hai fatto\nniente 'e male.{61}{63}",
+    "0013": "Signor Leslaie,\nsimmo pronte!{61}{63}"
+  }
+}

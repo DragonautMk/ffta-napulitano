@@ -1,0 +1,8 @@
+id = "napulitano"
+api = 3
+name = "Napulitano"
+version = "0.9"
+author = "DragonautMk"
+description = "Demo. Neapolitan as a sixth language: the commands, some items and the first scene. The rest stays in Italian"
+changes = ["texts"]
+source = "https://github.com/DragonautMk/ffta-napulitano"
