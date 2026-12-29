@@ -3,8 +3,8 @@
 A demo mod for FFTA DE-ReBuild that adds **Neapolitan as a sixth language**. It shows how a mod adds a language of its own,
 and it is meant to be fun to try, not a full translation.
 
-**It needs the [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) release after 1.4.0**, which is not out
-yet. 1.4.0 skips it and asks for an update of the game.
+**Requires [FFTA DE-ReBuild 1.5.0](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/tag/v1.5.0) or later.** The mod uses API level 3.
+The mod passes the 1.5.0 asset validator.
 
 ## What you see
 
